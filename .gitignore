@@ -1,0 +1,28 @@
+# Unity Hot Reload - Git Ignore
+
+# Third-party libraries (users must download these separately)
+Libs/*.dll
+Libs/*.xml
+Libs/*.pdb
+
+# Keep the Libs folder but ignore its contents
+!Libs/.gitkeep
+
+# Unity generated files
+*.meta
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.sln*
+*.csproj
+
+# OS files
+.DS_Store
+Thumbs.db

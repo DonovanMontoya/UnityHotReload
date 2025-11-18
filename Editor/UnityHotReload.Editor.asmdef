@@ -1,0 +1,23 @@
+{
+  "name": "UnityHotReload.Editor",
+  "rootNamespace": "UnityHotReload.Editor",
+  "references": [
+    "UnityHotReload.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": true,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "0Harmony.dll",
+    "Mono.Cecil.dll",
+    "Microsoft.CodeAnalysis.dll",
+    "Microsoft.CodeAnalysis.CSharp.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

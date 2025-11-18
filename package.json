@@ -1,0 +1,20 @@
+{
+  "name": "com.donovan.unityhot reload",
+  "displayName": "Unity Hot Reload",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Hot reload plugin for Unity 6 - Edit code without stopping the game. Automatically detects code changes, recompiles, and patches running assemblies in real-time.",
+  "keywords": [
+    "hot reload",
+    "live coding",
+    "productivity",
+    "development",
+    "unity6"
+  ],
+  "author": {
+    "name": "Donovan Montoya",
+    "url": "https://github.com/DonovanMontoya"
+  },
+  "dependencies": {},
+  "type": "tool"
+}
