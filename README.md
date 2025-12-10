@@ -1,4 +1,4 @@
-# Unity Hot Reload
+# Unity Hot Reload || WIP
 
 A powerful hot reload plugin for Unity 6 that allows you to edit code and see changes immediately without stopping the game, recompiling, and restarting.
 
